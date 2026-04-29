@@ -3,6 +3,7 @@
 #include <stdlib.h>
 /* Limites del sistema */
 #define MAX_USUARIOS    5
+
 #define MAX_HISTORIAL   50
 #define MAX_INTENTOS    3
 
