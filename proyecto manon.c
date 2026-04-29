@@ -1,7 +1,5 @@
 #include <stdio.h>
-
 #include <string.h>
-
 #include <stdlib.h>
 /* Limites del sistema */
 #define MAX_USUARIOS    5
