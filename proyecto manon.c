@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 #include <string.h>
-#include <stdlib.h>
 
+#include <stdlib.h>
 /* Limites del sistema */
 #define MAX_USUARIOS    5
 #define MAX_HISTORIAL   50
